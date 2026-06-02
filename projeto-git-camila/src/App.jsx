@@ -2,7 +2,21 @@ import { useEffect, useState } from "react";
 import "./App.css";
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [segundos, setSegundos] = useState(1250)
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      if (segundos > 0) {
+        setSegundos(segundos - 1)
+      }
+    }, 1000);
+
+    return () => clearInterval(timer)
+  }, [segundos])
+
+  const horas = Math.floor(segundos / 3600);
+  const minutos = Math.floor((segundos % 3600) / 60);
+  const segundosRestantes = segundos % 60;
 
   return (
     <>
@@ -10,7 +24,7 @@ function App() {
         <h1>Curso Master</h1>
 
         <div className="timer">
-          <h1>timer</h1>
+          {horas}:{minutos}:{segundosRestantes}
         </div>
 
         <p className="impact">

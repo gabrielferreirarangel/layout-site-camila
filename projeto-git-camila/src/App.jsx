@@ -109,7 +109,7 @@ function App() {
         <h2>Sobre o Autor</h2>
 
         <div className="autor">
-          {/*<div className="foto"><img src={autorImage1} alt="autor numero 1" className="autorImage"/></div>*/}
+          <div className="foto">{/*<img src={autorImage1} alt="autor numero 1" className="autorImage"/>*/}</div>
 
           <p>
             Profissional com anos de experiência na área e centenas

@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react"
 import "./App.css"
 
-import autorImage1 from './assets/img1.jpg'
-
+import autorImage1 from './assets/img1.jpeg'
+import autorImage2 from './assets/img2.jpeg'
 function App() {
   const [segundos, setSegundos] = useState(1250)
 
@@ -22,6 +22,7 @@ function App() {
 
   return (
     <>
+   
       <header>
         <h1>Curso Master</h1>
 
@@ -106,16 +107,23 @@ function App() {
       </section>
 
       <section>
-        <h2>Sobre o Autor</h2>
+        <h2>Sobre os Autores</h2>
 
         <div className="autor">
-          <div className="foto">{/*<img src={autorImage1} alt="autor numero 1" className="autorImage"/>*/}</div>
-
-          <p>
+          <div className="foto">{<img src={autorImage2} alt="autor numero 1" className="autorImage"/>}
+          <p>Lucas Dias</p>
+         
+          
+          </div>
+           <div className="foto">{<img src={autorImage1} alt="autor numero 1" className="autorImage"/>}
+           <p>Gabriel Rangel</p>
+           
+           </div>
+        </div><br /><br /><br /><br />
+        <p>
             Profissional com anos de experiência na área e centenas
             de alunos atendidos.
           </p>
-        </div>
       </section>
 
       <section>

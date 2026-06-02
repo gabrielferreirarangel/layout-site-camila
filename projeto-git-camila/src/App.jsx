@@ -1,5 +1,7 @@
-import { useEffect, useState } from "react";
-import "./App.css";
+import { useEffect, useState } from "react"
+import "./App.css"
+
+import autorImage1 from './assets/img1.jpg'
 
 function App() {
   const [segundos, setSegundos] = useState(1250)
@@ -9,14 +11,14 @@ function App() {
       if (segundos > 0) {
         setSegundos(segundos - 1)
       }
-    }, 1000);
+    }, 1000)
 
     return () => clearInterval(timer)
   }, [segundos])
 
-  const horas = Math.floor(segundos / 3600);
-  const minutos = Math.floor((segundos % 3600) / 60);
-  const segundosRestantes = segundos % 60;
+  const horas = Math.floor(segundos / 3600)
+  const minutos = Math.floor((segundos % 3600) / 60)
+  const segundosRestantes = segundos % 60
 
   return (
     <>
@@ -28,7 +30,7 @@ function App() {
         </div>
 
         <p className="impact">
-          Felicidade e dinheiro hehe, #hatesociety.
+          Frase emocionante.
         </p>
       </header>
 
@@ -107,7 +109,7 @@ function App() {
         <h2>Sobre o Autor</h2>
 
         <div className="autor">
-          <div className="foto"></div>
+          {/*<div className="foto"><img src={autorImage1} alt="autor numero 1" className="autorImage"/></div>*/}
 
           <p>
             Profissional com anos de experiência na área e centenas
@@ -152,7 +154,7 @@ function App() {
         WhatsApp
       </a>
     </>
-  );
+  )
 }
 
 export default App
